@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&display=swap');
+
+:root{font-family:"Nunito Sans",system-ui,sans-serif;color:#1f3b57;background:#f2f8fc}
+body{margin:0;background:#f2f8fc;color:#1f3b57}
+button,a{-webkit-tap-highlight-color:transparent}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #175ea0;outline-offset:3px}
+header{background:#fff;border-bottom:1px solid #dce8f1}
+.header-inner,main,nav>div{width:min(100% - 40px,860px);margin-inline:auto}
+.header-inner{height:74px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-size:25px;font-weight:900}
+.brand span{display:grid;place-items:center;width:41px;height:41px;border-radius:13px;background:#fff0d3;color:#96470b}
+main{padding:28px 0 116px;outline:none}
+.welcome,.intro{background:#e4f1fa;border:1px solid #d3e6f4;border-radius:24px;padding:27px 30px}
+.welcome{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.eyebrow{display:flex;align-items:center;gap:8px;font-weight:900;letter-spacing:.09em;font-size:14px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.1;font-weight:900;letter-spacing:-.045em;margin:8px 0 12px}
+.welcome p{display:flex;align-items:center;gap:8px}
+p{font-size:17px;color:#4a5b6b;line-height:1.45}
+.clock{display:flex;align-items:center;gap:12px;background:white;border-radius:18px;padding:12px 20px;white-space:nowrap}
+.clock time{font-size:clamp(30px,5vw,48px);font-weight:900;font-variant-numeric:tabular-nums;line-height:1.15}
+h2{font-size:26px;font-weight:900;line-height:1.15}
+.section-title{margin:25px 0 14px}
+.routine,.family{display:grid;gap:16px}
+.card{border:1px solid #d7e4ed;background:#fff;border-radius:20px;overflow:hidden}
+.current{border:2px solid #b45309}
+.ribbon{display:flex;align-items:center;gap:9px;background:#b45309;color:white;padding:9px 18px;font-size:14px;font-weight:900;letter-spacing:.055em}
+.activity-inner{display:grid;grid-template-columns:34% minmax(0,1fr)}
+.photo{position:relative;overflow:hidden;display:grid;place-items:center;min-height:170px;background:#e5f0f8;color:#426987}
+.photo img{position:absolute;max-width:none;width:200%;height:200%;object-fit:cover;top:0;left:0}
+.photo.park img{left:-100%}
+.photo.carmen img{top:-100%}
+.photo.lunch img{top:-100%;left:-100%}
+.body{padding:17px 21px}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:8px;background:#e8f2fb;font-size:14px;font-weight:900}
+.current .badge:not(.checked){background:#fff0dc;color:#8f3c06}
+.badge.checked{background:#e4f5e9;color:#1b6e3a}
+h3{display:flex;align-items:center;gap:8px;font-size:24px;font-weight:900;line-height:1.2;margin:8px 0 4px}
+h3 svg,.btn svg{flex-shrink:0}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:8px 14px;border:1px solid transparent;border-radius:11px;font-size:16px;font-weight:800;text-decoration:none;line-height:1.2;text-align:center}
+.green{background:#1b6e3a;color:#fff}
+.light{background:#fff;color:#1f3b57;border-color:#c4d6e4}
+.intro{margin-bottom:18px}
+.family{grid-template-columns:repeat(2,minmax(0,1fr))}
+.person .photo{aspect-ratio:1.65;min-height:0}
+.person .body{display:grid;justify-items:start;gap:8px}
+.person p{min-height:3em}
+.call{text-transform:uppercase}
+.guide .photo{height:clamp(200px,35vw,340px)}
+.guide .actions{justify-content:space-between}
+.sos-card h2{margin:9px 0 14px}
+.emergency{background:white;color:#8e3311;border-color:#ce9c85;margin-top:16px}
+.notice{padding:12px 16px;background:#fff0dc;border-radius:12px;margin-bottom:14px}
+nav{position:fixed;bottom:0;inset-inline:0;background:#fff;border-top:1px solid #d7e4ed;padding:7px 0 max(7px,env(safe-area-inset-bottom));z-index:1}
+nav>div{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+nav button{display:grid;justify-items:center;align-content:center;gap:3px;min-height:61px;border-radius:12px;font-size:15px;font-weight:800;color:#4a5b6b}
+nav button[aria-current]{background:#e7f3fc;color:#1f3b57}
+dialog{position:fixed;inset:0;margin:auto;width:min(390px,calc(100% - 32px));background:white;color:#1f3b57;border:1px solid #d7e4ed;border-radius:20px;padding:24px}
+dialog p{margin-top:8px}
+dialog::backdrop{background:#1f3b5780}
+@media(max-width:580px){.header-inner,main,nav>div{width:calc(100% - 28px)}main{padding-top:17px}.header-inner{height:64px}.welcome,.intro{padding:18px}.welcome{flex-wrap:wrap}.clock{padding:8px 13px}.activity-inner{grid-template-columns:1fr}.activity .photo{height:180px;min-height:0}.body{padding:13px}.family{gap:9px}.person .body{padding:10px}.person p{min-height:0}.person .call{width:100%;font-size:14px;padding:7px 4px}.person .call svg{width:16px}h3{font-size:22px}}

@@ -1,0 +1,10 @@
+{
+  "description": "Apoya a personas con Alzheimer en etapa temprana con rutinas guiadas, recordatorios visuales y llamadas sencillas a familiares y emergencias.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

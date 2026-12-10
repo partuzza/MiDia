@@ -1,0 +1,22 @@
+const icon = (d: string) => function Icon({ size = 24, strokeWidth = 2 }: { size?: number; strokeWidth?: number }) {
+  return <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round"><path d={d}/></svg>;
+};
+export const Sun = icon('M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0Z');
+export const Clock = icon('M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM12 6v6l4 2');
+export const CalendarDays = icon('M3 5h18v16H3zM3 10h18M8 3v4m8-4v4m-9 7h2m3 0h2m3 0h1');
+export const House = icon('m2 11 10-8 10 8M5 10v11h14V10m-9 11v-7h4v7');
+export const UserRound = icon('M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2');
+export const UsersRound = icon('M15 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM3 21v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2m0-17a4 4 0 0 1 0 7m2 4a5 5 0 0 1 2 4v2');
+export const ShieldPlus = icon('m12 2 8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6zM9 11h6m-3-3v6');
+export const Volume2 = icon('M3 9h4l5-4v14l-5-4H3zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14');
+export const Heart = icon('M12 21 4 13C-2 7 6 1 12 7c6-6 14 0 8 6z');
+export const Phone = icon('M4 3h4l2 5-3 2a15 15 0 0 0 7 7l2-3 5 2v4c0 1-1 2-2 2C9 21 3 15 2 5c0-1 1-2 2-2Z');
+export const Coffee = icon('M3 8h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zm14 1h2a3 3 0 0 1 0 6h-2M2 22h20M8 2v3m4-3v3');
+export const Footprints = icon('M5 4c-3 0-4 6-2 9 3 3 6-1 6-4 0-3-2-5-4-5Zm14 4c3 0 4 6 2 9-3 3-6-1-6-4 0-3 2-5 4-5ZM4 19l3-2m10 4 3 1');
+export const Utensils = icon('M4 3v6a3 3 0 0 0 6 0V3M7 3v19m12 0V3c-3 2-4 6-4 10h4');
+export const GlassWater = icon('M4 3h16l-2 18H6zM5 10c3-2 5 2 8 0s4-1 6 0');
+export const Pill = icon('M5 12l7-7a5 5 0 0 1 7 7l-7 7a5 5 0 0 1-7-7Zm4-4 7 7');
+export const Check = icon('m4 12 5 5L20 6');
+export const ChevronRight = icon('m9 5 7 7-7 7');
+export const ArrowRight = icon('M3 12h17m-7-7 7 7-7 7');
+export const ArrowLeft = icon('M21 12H4m7-7-7 7 7 7');

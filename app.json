@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Mi Día",
+    "slug": "mi-dia",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F2F8FC",
+    "plugins": [
+      ["expo-notifications", { "sounds": ["./assets/sounds/routine.wav", "./assets/sounds/appointment.wav"] }],
+      ["expo-location", { "locationWhenInUsePermission": "Permite que Mi Día comparta tu ubicación con Carmen al pedir ayuda." }],
+      ["expo-contacts", { "contactsPermission": "Permite que Mi Día pueda iniciar llamadas a tu familia." }],
+      ["expo-audio", { "microphonePermission": false }]
+    ],
+    "android": {
+      "permissions": ["android.permission.SCHEDULE_EXACT_ALARM", "android.permission.VIBRATE"],
+      "package": "com.midia.app"
+    },
+    "ios": {
+      "bundleIdentifier": "com.midia.app",
+      "supportsTablet": true
+    },
+    "web": { "bundler": "metro" }
+  }
+}

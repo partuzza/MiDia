@@ -1,0 +1,14 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "noUncheckedIndexedAccess": true
+  },
+  "include": [
+    "App.tsx",
+    "src/app/day.ts",
+    "src/app/NativeIcon.tsx",
+    "src/services/**/*.ts",
+    ".expo/types/**/*.ts"
+  ]
+}
